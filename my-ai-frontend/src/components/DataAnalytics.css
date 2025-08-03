@@ -1,0 +1,121 @@
+.data-analytics-container {
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #6C63FF 100%);
+  padding: 100px 20px;
+  color: #f2f2f2;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+.data-analytics-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  width: 100%;
+  gap: 40px;
+}
+
+.data-left {
+  flex: 1 1 650px;
+}
+
+.data-right {
+  flex: 1 1 400px;
+  text-align: right;
+  padding-left: 20px;
+}
+
+.data-title {
+  font-size: 3rem;
+  font-weight: bold;
+  background: linear-gradient(90deg, #ffffff, #6C63FF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.data-description {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 30px;
+  color: #e2e2e2;
+}
+
+.data-points {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.data-points div {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 12px rgba(108, 99, 255, 0.1);
+  border-left: 4px solid #6C63FF;
+  color: #ddd;
+}
+
+.data-points .icon {
+  margin-right: 10px;
+  color: #6C63FF;
+}
+
+.data-images {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.data-images img {
+  width: 100%;
+  max-width: 250px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(108, 99, 255, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.data-images img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(108, 99, 255, 0.6);
+}
+
+/* Animations */
+.fade-in-up {
+  opacity: 0;
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+.fade-in-up.delay-1 { animation-delay: 0.2s; }
+.fade-in-up.delay-2 { animation-delay: 0.4s; }
+.fade-in-up.delay-3 { animation-delay: 0.6s; }
+.fade-in-up.delay-4 { animation-delay: 0.8s; }
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .data-analytics-inner {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .data-right {
+    padding-left: 0;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .data-images {
+    justify-content: center;
+  }
+}
+

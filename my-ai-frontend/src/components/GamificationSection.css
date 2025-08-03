@@ -1,0 +1,94 @@
+.gamification-section {
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #6C63FF 100%);
+  padding: 80px 20px;
+  color: #f0f0f0;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.gamification-container {
+  max-width: 1200px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.gamification-left {
+  flex: 1 1 500px;
+}
+
+.gamification-title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.gamification-image-wrapper {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.gamification-image {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.gamification-image:hover {
+  transform: scale(1.03);
+}
+
+.gamification-right {
+  flex: 1 1 500px;
+}
+
+.gamification-description {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 25px;
+  color: #e0e0e0;
+}
+
+.gamification-points {
+  list-style: none;
+  padding: 0;
+}
+
+.gamification-points li {
+  margin-bottom: 12px;
+  font-size: 1rem;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px 14px;
+  border-left: 3px solid #ffffff;
+  border-radius: 8px;
+}
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .gamification-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .gamification-title {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .gamification-description {
+    text-align: center;
+  }
+
+  .gamification-points {
+    text-align: left;
+  }
+}

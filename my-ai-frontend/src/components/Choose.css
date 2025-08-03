@@ -1,0 +1,95 @@
+.why-opslify-section {
+  padding: 60px 20px;
+  background: linear-gradient(to right, #6C63FF, #000000);
+  color: #ffffff;
+  text-align: center;
+
+}
+
+.why-heading {
+  font-size: 2.8rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.why-description {
+  font-size: 1.15rem;
+  max-width: 900px;
+  margin: 0 auto 40px auto;
+  line-height: 1.7;
+  color: #f0f0f0;
+}
+
+.why-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.why-image {
+  flex: 1;
+  max-width: 450px;
+  border-radius: 16px;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+}
+
+.why-points {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  max-width: 500px;
+  margin-top: 20px;
+}
+
+.why-points ul {
+  display: contents;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.why-points li {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 15px 20px;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.why-points li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 255, 255, 0.25);
+}
+
+.why-points span {
+  font-size: 1.3rem;
+  color: #00f2ff;
+  margin-top: 2px;
+}
+
+.why-points p {
+  margin: 0;
+  font-size: 1rem;
+  color: #fff;
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .why-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .why-points {
+    grid-template-columns: 1fr;
+  }
+}
+
